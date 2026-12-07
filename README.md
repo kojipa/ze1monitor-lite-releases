@@ -12,7 +12,7 @@ Android 8.0 以上で快適に動く端末なら、[通常版](https://github.co
 
 ## ダウンロード
 
-[Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases) から `ze1monitor-lite-0.1.6.apk` をダウンロードしてください。
+[Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases) から `ze1monitor-lite-0.1.7.apk` をダウンロードしてください。
 
 ## できること
 
@@ -65,14 +65,14 @@ Android 8.0 以上で快適に動く端末なら、[通常版](https://github.co
 
 ## 実車で試していないこと
 
-この版（lite-0.1.6）は、まだ実車で動かしていない試験版です。値の読み方は通常版と同じで、実車の記録（2018年式 40kWh）で計算が合うことを確かめています。
+この版（lite-0.1.7）は、まだ実車で動かしていない試験版です。値の読み方は通常版と同じで、実車の記録（2018年式 40kWh）で計算が合うことを確かめています。
 次のことは、まだ実車で確かめていません。
 
 - このアプリを実車につないで動かすこと（表示の更新の速さ、長時間の接続を含む）
 - Android 5〜7 の端末での動作
 - 急速充電中の表示、62kWh（e+）の車、2018年式 40kWh 以外の年式・グレード
 
-気づいたことは、[報告フォーム](https://docs.google.com/forms/d/e/1FAIpQLSclf5l6DPGDX64-3JDfNzAvxoqTRNH3-xf9LgrAWVtxSSxtJA/viewform) から送ってください（端末名と Android のバージョンも教えてください）。
+気づいたことは、[報告フォーム](https://docs.google.com/forms/d/e/1FAIpQLSclf5l6DPGDX64-3JDfNzAvxoqTRNH3-xf9LgrAWVtxSSxtJA/viewform) から送ってください（端末名と Android のバージョンも教えてください）。lite-0.1.7 からは、アプリの設定の「不具合・要望を報告する」から、画像を3枚まで付けて送れます。
 
 ## 安全について
 
