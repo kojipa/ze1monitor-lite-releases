@@ -12,7 +12,7 @@ Android 8.0 以上で快適に動く端末なら、[通常版](https://github.co
 
 ## ダウンロード
 
-[Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases) から `ze1monitor-lite-0.1.7.apk` をダウンロードしてください。
+[Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases) から `ze1monitor-lite-0.1.8.apk` をダウンロードしてください。
 
 ## できること
 
