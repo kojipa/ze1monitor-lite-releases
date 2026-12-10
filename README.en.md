@@ -13,7 +13,7 @@ The app screens are in Japanese only.
 
 ## Download
 
-Download `ze1monitor-lite-0.1.7.apk` from [Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases).
+Download `ze1monitor-lite-0.1.8.apk` from [Releases](https://github.com/kojipa/ze1monitor-lite-releases/releases).
 
 ## Features
 
